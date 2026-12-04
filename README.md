@@ -1,6 +1,6 @@
 ﻿# Hottabych Internet 1.0 RC2
 
-![Предпросмотр Hottabych Internet](Wallpapers/Preview/preview.jpg)
+![Предпросмотр Hottabych Internet](Wallpapers/Preview/Preview.jpg)
 
 Компактная кнопка для запуска ярлыка интернет-подключения или управления PPPoE вдохновлённая фильмом «}{отт@бь)ч» 2006 года. Приложение написано на C# Windows Forms, .NET Framework 3.5 и x86; исходный проект открывается и скомпилирован в Visual C# 2008 Express.
 
